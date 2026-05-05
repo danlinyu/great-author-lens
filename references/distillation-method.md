@@ -1,10 +1,12 @@
 # Distillation Method
 
-This skill adapts the public Nuwa approach from `https://github.com/alchaincyf/nuwa-skill`: extract how a thinker works, not a surface imitation of what they say.
+This repo adapts the public Nuwa approach from `https://github.com/alchaincyf/nuwa-skill`: extract how a thinker works, not a surface imitation of what they say.
+
+The root `great-author-lens` skill is only the orchestrator. Detailed author distillations live as child skills under `skills/<author>-craft-lens/SKILL.md`.
 
 ## What To Extract
 
-For each author lens, capture:
+For each child author skill, capture:
 
 - Core craft model: the repeated way the author organizes story problems.
 - Diagnostic question: the question this lens asks that a generic critique might miss.
@@ -32,13 +34,13 @@ Do not let a single famous-author lens dominate the recommendation. Combine lens
 
 The synthesis matters more than the name-dropping.
 
-## Updating The Skill
+## Updating The Skill Set
 
 When adding an author:
 
-1. Add a compact entry to `author-lenses.md`.
-2. Include at least one best-use case and one overuse risk.
-3. Avoid long quotes.
-4. Avoid style-imitation instructions for living authors.
-5. Add project-fit notes only if the author lens materially helps Moonbound Oath, Broken Lantern Code, or a likely future project.
-
+1. Create `skills/<author>-craft-lens/SKILL.md`.
+2. Give the child skill its own frontmatter, core models, diagnostic protocol, revision moves, best uses, and failure modes.
+3. Add the child skill to `references/skill-map.md`.
+4. Avoid long quotes.
+5. Avoid style-imitation instructions for living authors.
+6. Add project-fit notes only if the author lens materially helps Moonbound Oath, Broken Lantern Code, or a likely future project.

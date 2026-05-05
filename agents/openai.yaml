@@ -1,4 +1,4 @@
 interface:
   display_name: "Great Author Lens"
-  short_description: "Fiction craft lenses from major SFF authors"
-  default_prompt: "Use $great-author-lens to diagnose my chapter through great sci-fi and fantasy author lenses."
+  short_description: "Orchestrates detailed author craft lenses"
+  default_prompt: "Use $great-author-lens to load the right author craft lenses and diagnose my chapter."
