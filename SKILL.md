@@ -8,7 +8,7 @@ metadata:
 
 # Great Author Lens Orchestrator
 
-This skill is the routing layer. It should not behave like a one-page summary of famous authors. It selects, loads, and synthesizes detailed child skills from `skills/*-craft-lens/SKILL.md`, then applies them to the user's story problem.
+This skill is the routing layer. It should not behave like a one-page summary of famous authors. It selects, loads, and synthesizes Nuwa-style child skills from `skills/*-craft-lens/SKILL.md`, then applies them to the user's story problem. Each child skill contains its own agentic protocol, identity card, mental models, decision heuristics, expression-DNA adapter, values/anti-patterns, lineage, honest boundaries, validation cases, and six research-note files.
 
 Use author names as craft lenses, not masks. For living authors, do not impersonate them and do not generate prose in their style. For all authors, prefer "apply this author's craft model" over "write like this author."
 
@@ -16,7 +16,7 @@ Use author names as craft lenses, not masks. For living authors, do not imperson
 
 1. Classify the task: outline, chapter diagnosis, scene repair, line revision, worldbuilding, magic/tech system, horror, battle, romance, mystery, serial continuity, or market positioning.
 2. Select 1-6 child skills. Use `references/skill-map.md` for routing.
-3. Load the selected child `SKILL.md` files from `skills/<skill-name>/SKILL.md`.
+3. Load the selected child `SKILL.md` files from `skills/<skill-name>/SKILL.md`. If evidence matters, also inspect that child's `references/research/` files.
 4. Apply each lens independently first, then synthesize. The final answer should not be a list of author trivia.
 5. For project-specific work, load `references/project-fit.md` and combine it with the selected child skills.
 6. If asked to revise text, preserve the user's established canon, accepted-file status, and project voice. Use lenses to choose edits, not to overwrite the voice.
@@ -93,4 +93,3 @@ For chapter diagnosis, lead with the most urgent craft risk, then show author-le
 - `references/skill-map.md`: routing map for child skills.
 - `references/project-fit.md`: project-specific boards for Moonbound Oath and Broken Lantern Code.
 - `references/distillation-method.md`: method for adding or revising child skills.
-
